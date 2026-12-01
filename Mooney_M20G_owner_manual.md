@@ -426,7 +426,7 @@ Conduct the landing **straight ahead**, making only minor course changes to avoi
 5. Boost pump – **ON**
 6. Ignition switch – **both**
 
-If the propeller is no longer being turned by the slipstream, the engine must be **motored with the starter**.
+If the propeller is no longer **windmilling** (turned by the relative airflow), the engine must be **motored with the starter**.
 
 ---
 
